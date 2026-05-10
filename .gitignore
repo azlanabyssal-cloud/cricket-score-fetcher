@@ -1,0 +1,12 @@
+.DS_Store
+
+# api key - never commit this
+config.json
+
+# cached api response
+cache.json
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
